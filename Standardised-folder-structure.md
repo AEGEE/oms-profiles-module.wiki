@@ -3,7 +3,7 @@
 
 As per [here](http://stackoverflow.com/questions/18927298/node-js-project-naming-conventions-for-files-folders/20885809#20885809), there is **no standard**, thus I set our standard to be:
 
-
+```
 README, licences, and other files
 package.json      <!-- handle our npm packages -->
 tests/            <!-- container of all test data -->
@@ -23,3 +23,4 @@ lib/              <!-- container of all application data -->
 -- public/          <!-- container for our static files like css-->
 ------ style.css
 ------ (...and so on)
+```
